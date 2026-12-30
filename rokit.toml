@@ -1,0 +1,9 @@
+# Rokit Toolchain Manager (https://github.com/rojo-rbx/rokit)
+# 설치 후 프로젝트 루트에서 `rokit install` 실행
+
+[tools]
+rojo = "rojo-rbx/rojo@7.7.1"
+wally = "upliftgames/wally@0.3.2"
+selene = "Kampfkarren/selene@0.31.0"
+stylua = "JohnnyMorganz/StyLua@2.5.2"
+lune = "lune-org/lune@0.10.4"

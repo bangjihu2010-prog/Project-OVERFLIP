@@ -1,0 +1,12 @@
+[package]
+name = "overflip/project-overflip"
+version = "0.1.0"
+registry = "https://github.com/UpliftGames/wally-index"
+realm = "shared"
+
+[dependencies]
+jecs = "ukendio/jecs@0.10.0"
+
+[server-dependencies]
+# ProfileStore는 단일 ModuleScript이므로 src/server/Vendor/ProfileStore.luau에 직접 배치합니다.
+# 공식 저장소: https://github.com/MadStudioRoblox/ProfileStore
